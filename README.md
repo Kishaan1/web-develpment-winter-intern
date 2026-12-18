@@ -1,42 +1,40 @@
-# Week 1: Semantic HTML5 Portfolio Page
+# Web Development Winter Internship — Portfolio Project
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Accessibility](https://img.shields.io/badge/A11y-Semantic%20HTML-10B981?style=for-the-badge)
+![Responsive](https://img.shields.io/badge/Responsive-Mobile%20Ready-10B981?style=for-the-badge)
 
-A clean, accessible, multi-section personal portfolio built with **semantic HTML5** as part of **Week 1: Build the Page Structure** for the Web Development Winter Internship.
-
----
-
-## Live Preview (Browser Screenshot)
-
-![Portfolio Browser Screenshot](./browser_screenshot.png)
+A responsive, multi-section personal portfolio built across **Week 1 (Semantic HTML5)** and **Week 2 (Responsive CSS3)** for the Web Development Winter Internship.
 
 ---
 
-## Project Objectives
+## Live Previews
 
-1. **Environment & Learning:** Set up **Visual Studio Code** and review the [MDN HTML Basics Guide](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics).
-2. **Multi-Section Structure (`index.html`):** Build a complete portfolio page containing a header, navigation menu, About section, Skills list, Projects section with 3 cards, Contact form, and footer.
-3. **Semantic & Accessible Markup:** Use **10+ distinct HTML tags** (`header`, `nav`, `main`, `section`, `article`, `img`, `ul`, `li`, `form`, `label`, `input`, `textarea`, `button`, `footer`, etc.) with descriptive `alt` text on every image.
-4. **Documentation & Submission:** Package the explanation, full HTML source code, and browser screenshot into a 2–3 page Word/PDF report.
+### Week 2 — Desktop View (`1280px`)
+![Desktop Portfolio Screenshot](./week2_images/desktop_screenshot.png)
+
+### Week 2 — Mobile Views (`375px` & `412px`)
+| iPhone SE / 13 mini (`375px`) | Pixel 7 / Galaxy (`412px`) |
+| :---: | :---: |
+| ![Mobile 375px](./week2_images/mobile_375_screenshot.png) | ![Mobile 412px](./week2_images/mobile_412_screenshot.png) |
 
 ---
 
-## Semantic HTML5 Architecture
+## Weekly Progress
 
-| Tag | Role in `index.html` |
-| :--- | :--- |
-| `<header>` | Top banner containing the portfolio title, role subtitle, and primary navigation |
-| `<nav>` | Accessible navigation menu (`aria-label="Primary Navigation"`) with section anchor links |
-| `<main>` | Wraps the primary content of the portfolio |
-| `<section>` | Separates logical content blocks (`#about`, `#skills`, `#projects`, `#contact`) |
-| `<article>` | Represents each of the 3 standalone project cards inside the Projects grid |
-| `<ul>` / `<li>` | Structures navigation links and the Skills list |
-| `<img>` | Displays the profile avatar and 3 project thumbnails, each with descriptive `alt` text |
-| `<form>` | Contact form with `<label>`, `<input type="text">`, `<input type="email">`, `<textarea>`, and `<button>` |
-| `<footer>` | Closing copyright and semantic HTML5 attribution |
+### Week 1: Build the Page Structure
+- Set up **Visual Studio Code** and reviewed the [MDN HTML Basics Guide](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics).
+- Built `index.html` using **10+ semantic HTML5 tags** (`header`, `nav`, `main`, `section`, `article`, `ul`, `li`, `img`, `form`, `label`, `input`, `textarea`, `button`, `footer`).
+- Added descriptive `alt` text to every image and explicit `<label>` associations for all form inputs.
+- Screenshot saved in `week1_images/browser_screenshot.png` and submitted in `Week1_HTML_Portfolio_Submission.docx` / `.pdf`.
+
+### Week 2: Style It with CSS
+- Created `style.css` and linked **Poppins** and **Inter** from Google Fonts.
+- Added a cohesive blue and slate colour palette with CSS custom properties (`:root`), card shadows, pill skill badges, and smooth `:hover` transitions on links, project cards, and buttons.
+- Used **CSS Grid** (`repeat(3, 1fr)`) to place the 3 project cards side by side on desktop and a `@media (max-width: 768px)` media query to stack them vertically on phones.
+- Checked mobile layout at `375px` and `412px` widths with zero horizontal overflow.
+- Screenshots saved in `week2_images/` and submitted in `Week2_CSS_Responsive_Submission.docx` / `.pdf`.
 
 ---
 
@@ -44,47 +42,34 @@ A clean, accessible, multi-section personal portfolio built with **semantic HTML
 
 ```text
 .
-├── index.html                              # Main multi-section HTML5 portfolio page
-├── browser_screenshot.png                  # Full-page browser render of index.html
-├── Week1_HTML_Portfolio_Submission.docx    # Week 1 Word report (code + screenshot)
+├── index.html                              # Multi-section semantic HTML5 portfolio
+├── style.css                               # External responsive CSS3 stylesheet
+├── Week1_HTML_Portfolio_Submission.docx    # Week 1 Word report
 ├── Week1_HTML_Portfolio_Submission.pdf     # Week 1 PDF report (3 pages)
+├── Week2_CSS_Responsive_Submission.docx    # Week 2 Word report
+├── Week2_CSS_Responsive_Submission.pdf     # Week 2 PDF report (3 pages)
 ├── README.md                               # Project documentation
+├── week1_images/
+│   └── browser_screenshot.png              # Week 1 browser render
+├── week2_images/
+│   ├── desktop_screenshot.png              # Week 2 desktop render (1280px)
+│   ├── mobile_375_screenshot.png           # Week 2 mobile render (375px)
+│   └── mobile_412_screenshot.png           # Week 2 mobile render (412px)
 └── images/
-    ├── profile.png                         # Profile avatar for About section
-    ├── project-1.png                       # Personal Portfolio card thumbnail
-    ├── project-2.png                       # Weather Dashboard card thumbnail
-    └── project-3.png                       # Task Tracker App card thumbnail
+    ├── profile.png                         # Profile avatar
+    ├── project-1.png                       # Personal Portfolio card image
+    ├── project-2.png                       # Weather Dashboard card image
+    └── project-3.png                       # Task Tracker App card image
 ```
-
----
-
-## Core HTML Concepts Covered
-
-- **HTML Tags:** Building blocks enclosed in angle brackets (such as `<p>` or `<h1>`) that define page elements and structure content for the browser.
-- **Attributes:** Name-value pairs inside opening tags that configure elements (e.g., `href`, `src`, `alt`, `type`, `required`, `aria-label`).
-- **Semantic Elements:** Meaningful tags like `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>` that communicate structure to browsers, search engines, and assistive technologies.
 
 ---
 
 ## Running Locally
 
-### Option 1: Open Directly
-Double-click `index.html` or open it in any modern browser (Chrome, Edge, Firefox).
-
-### Option 2: Local HTTP Server
-```bash
-python -m http.server 8000
-```
-Then visit `http://localhost:8000` in your browser.
-
-### Option 3: VS Code Live Server
-Open the project folder in **VS Code**, right-click `index.html`, and select **Open with Live Server**.
-
----
-
-## Accessibility Checklist
-
-- [x] Every `<img>` includes a meaningful `alt` description (`4/4` images).
-- [x] Primary `<nav>` includes `aria-label="Primary Navigation"`.
-- [x] Every form input (`name`, `email`, `message`) is explicitly paired with a `<label for="...">`.
-- [x] Proper heading hierarchy (`<h1>` → `<h2>` → `<h3>`).
+1. **Open directly:** Double-click `index.html` in your file explorer to open it in any browser.
+2. **Local server:**
+   ```bash
+   python -m http.server 8000
+   ```
+   Then visit `http://localhost:8000`.
+3. **VS Code Live Server:** Right-click `index.html` in VS Code and choose **Open with Live Server**.
